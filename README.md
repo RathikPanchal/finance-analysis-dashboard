@@ -63,10 +63,10 @@ The transactions dashboard provides detailed transaction-level information, incl
 ## Dashboard Screenshots
 
 ### Overview Analysis
-![Finance Overview Dashboard](Screenshots/overview-dashboard.webp)
+![Finance Overview Dashboard]("D:\Excel_Projectssss\Finance_Analysis_Dashboard_PowerBI\Finance-overview-dashboard.webp.png")
 
 ### Transactions Dashboard
-![Finance Transactions Dashboard](Screenshots/transactions-dashboard.webp)
+![Finance Transactions Dashboard]("D:\Excel_Projectssss\Finance_Analysis_Dashboard_PowerBI\transactions-dashboard.webp.png")
 
 ## Business Insights
 The dashboard provides insights into:
